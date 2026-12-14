@@ -61,6 +61,9 @@ export const designs = [
   { category: 'Wash Effect', image: '/images/design-5.jpg', },
   { category: 'Whisker Effect', image: '/images/design-6.jpg',},
   { category: 'Whisker Effect', image: '/images/design-7.jpg',},
+  { category: 'Whisker Effect', image: '/images/design-8.jpg',},
+  { category: 'Whisker Effect', image: '/images/design-9.jpg',},
+
 
 ]
 
