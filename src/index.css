@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply font-body text-charcoal bg-white antialiased overflow-x-hidden; }
+h1, h2, h3 { @apply font-display; }
+:focus-visible { outline: 2px solid #163B63; outline-offset: 3px; }
+
+/* Denim twill: fine diagonal weave */
+.twill {
+  background-color: #163B63;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255,255,255,.05) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(-45deg, rgba(0,0,0,.08) 0 1px, transparent 1px 4px);
+}
+/* Laser line sweeping across the hero */
+@keyframes laser { 0% { transform: translateX(-10%); opacity: 0 } 10%,90% { opacity: 1 } 100% { transform: translateX(110%); opacity: 0 } }
+.laser-line { animation: laser 5s ease-in-out infinite; box-shadow: 0 0 18px 3px rgba(168,200,229,.9); }
+@media (prefers-reduced-motion: reduce) { .laser-line { animation: none; opacity: 0 } html { scroll-behavior: auto } }
