@@ -15,8 +15,8 @@ export default function Education() {
               <h3 className="mt-1 text-xl font-bold text-denim">{e.degree}</h3>
               <p className="text-charcoal/80">{e.institution} · {e.department}</p>
               <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
-                <div><dt className="font-semibold text-denim">Professional Training</dt><dd className="text-charcoal/70">{e.training}</dd></div>
-                <div><dt className="font-semibold text-denim">Certifications</dt><dd className="text-charcoal/70">{e.certifications}</dd></div>
+                {/* <div><dt className="font-semibold text-denim">Professional Training</dt><dd className="text-charcoal/70">{e.training}</dd></div> */}
+                {/* <div><dt className="font-semibold text-denim">Certifications</dt><dd className="text-charcoal/70">{e.certifications}</dd></div> */}
               </dl>
             </li>
           </Reveal>
